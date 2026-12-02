@@ -1,0 +1,16 @@
+{
+    "name": "mira-marking/mira",
+    "description": "MIRA (Marker's Intelligent Review Assistant): human-in-the-loop AI marking tool.",
+    "type": "project",
+    "license": "AGPL-3.0-only",
+    "homepage": "https://github.com/mira-marking/mira",
+    "authors": [
+        {
+            "name": "Val Adamescu",
+            "role": "Original author"
+        }
+    ],
+    "require": {
+        "php": "^8.4"
+    }
+}
