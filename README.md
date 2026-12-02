@@ -1,6 +1,6 @@
-# MIRA
+# MiraMark
 
-Marker's Intelligent Review Assistant: a human-in-the-loop AI marking tool. AI suggests rubric-based feedback; the marker decides.
+MIRA, the Marker's Intelligent Review Assistant: a human-in-the-loop AI marking tool. AI suggests rubric-based feedback; the marker decides.
 
 Status: in development. This repository is a placeholder; code will be published here later.
 
