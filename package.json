@@ -1,5 +1,5 @@
 {
-  "name": "miramark",
+  "name": "@miramark-app/miramark",
   "version": "0.0.1",
   "description": "Placeholder for MiraMark (MIRA: Marker's Intelligent Review Assistant), a human-in-the-loop AI marking tool. In development.",
   "license": "AGPL-3.0-only",
@@ -11,5 +11,8 @@
   "homepage": "https://miramark.uk",
   "files": [
     "README.md"
-  ]
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }

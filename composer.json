@@ -1,5 +1,5 @@
 {
-    "name": "miramark/miramark",
+    "name": "miramark-app/miramark",
     "description": "MiraMark (MIRA: Marker's Intelligent Review Assistant): human-in-the-loop AI marking tool.",
     "type": "project",
     "license": "AGPL-3.0-only",
